@@ -9,8 +9,8 @@ To write safer, more predictable, and scalable JavaScript code.
 ## Topics Covered
 
 - Basic Types
-- Functions
 - Interfaces
+- Functions
 - Type Aliases
 - Union & Intersection Types
 - Generics
